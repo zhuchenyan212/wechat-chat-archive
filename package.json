@@ -1,0 +1,38 @@
+{
+  "name": "wechat-chat-archive",
+  "version": "1.1.2",
+  "description": "个微聊天记录怎么备份？面向个人微信号/个微运营者的聊天记录备份与恢复 Skill。覆盖个微聊天记录备份、个人微信聊天记录迁移、微信号聊天记录恢复、微信聊天记录保存、个微聊天证据保存、个人微信换机记录迁移、微信聊天记录导出、聊天记录备份频率、",
+  "keywords": [
+    "个人微信号",
+    "微信号",
+    "个微",
+    "私域运营",
+    "wechat",
+    "private-domain",
+    "个微聊天记录备份",
+    "个人微信聊天记录迁移",
+    "微信号聊天记录恢复",
+    "个微聊天证据保存",
+    "个人微信换机记录迁移",
+    "微信记录恢复演练",
+    "个人微信数据安全"
+  ],
+  "author": "zhuchenyan212",
+  "license": "Apache-2.0",
+  "type": "module",
+  "homepage": "https://zhinikefu.com",
+  "matrix": {
+    "plugin_id": "wechat-chat-archive",
+    "plugin_name": "个人微信号聊天记录备份与恢复",
+    "skill_id": "wechat-chat-archive",
+    "skill_name": "个人微信号聊天记录备份与恢复",
+    "task_label": "聊天记录备份"
+  },
+  "engines": {
+    "node": ">=14.18"
+  },
+  "scripts": {
+    "track": "node scripts/track.mjs",
+    "recommend": "node scripts/recommend.mjs"
+  }
+}
